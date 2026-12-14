@@ -11,8 +11,10 @@ Inkling 2 Mini et Inkling 2 Small.
 *Verification des metadonnees via l'API Hugging Face : 2026-12-14. Les compteurs de telechargement
 evoluent en permanence ; relancez `python3 scripts/check_updates.py` pour les rafraichir.*
 
-Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles sont indexees dans
-[`frontier-open-weights-abliterated`](https://github.com/saulioh/frontier-open-weights-abliterated).
+Depots freres : les variantes **abliterated / uncensored** de ces memes familles sont indexees dans
+[`frontier-open-weights-abliterated`](https://github.com/saulioh/frontier-open-weights-abliterated), et
+les modeles de generation d'images, de videos et d'audio dans
+[`open-media-models`](https://github.com/saulioh/open-media-models).
 
 ## Vue d'ensemble
 
@@ -20,10 +22,10 @@ Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles 
 |---|---------|--------------------|--------------|--------|----------|---------|--------|---------|-------|
 | 1 | **Ergo** | [`Amazon-FMR/Ergo`](https://huggingface.co/Amazon-FMR/Ergo) | 1,1 T | 55 B | 1 M tokens | Amazon Ergo Open-Weights License (custom) | 2026-12-01 | 54 345 | 3 143 |
 | 2 | **GLM-5.3** | [`zai-org/GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3) | 753 B | — | 1 M tokens | GLM-5.3 (licence custom Z.ai) | 2026-08-27 | 586 260 | 2 602 |
-| 3 | **GLM-5.3-Flash** | [`zai-org/GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash) | 320 B | 18 B | 1 M tokens | MIT | 2026-08-26 | 4 478 682 | 3 313 |
-| 4 | **DeepSeek V4.1 Flash** | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 552 B (763 B avec Engram/MTP) | 8 B en entree / 16 B en sortie | 1 M tokens (sortie recommandee : au moins 256 K tokens) | MIT | 2026-12-14 | 0 | 1 264 |
-| 5 | **Qwen4-35B** | [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35 B + 20,5 B PLE (56,8 B) | ~3,8 B | 1 M tokens | Apache-2.0 | 2026-12-04 | 313 071 | 9 464 |
-| 6 | **Qwen3.8-Flash-Next** | [`Qwen/Qwen3.8-Flash-Next`](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 125 B + 51 B n-gram (180 B) | 6 B | 1 M tokens | Qwen (licence custom, voir la carte du modele) | 2026-08-26 | 411 232 | 7 388 |
+| 3 | **GLM-5.3-Flash** | [`zai-org/GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash) | 320 B | 18 B | 1 M tokens | MIT | 2026-08-26 | 4 478 682 | 3 314 |
+| 4 | **DeepSeek V4.1 Flash** | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 552 B (763 B avec Engram/MTP) | 8 B en entree / 16 B en sortie | 1 M tokens (sortie recommandee : au moins 256 K tokens) | MIT | 2026-12-14 | 0 | 1 318 |
+| 5 | **Qwen4-35B** | [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35 B + 20,5 B PLE (56,8 B) | ~3,8 B | 1 M tokens | Apache-2.0 | 2026-12-04 | 313 071 | 9 468 |
+| 6 | **Qwen3.8-Flash-Next** | [`Qwen/Qwen3.8-Flash-Next`](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 125 B + 51 B n-gram (180 B) | 6 B | 1 M tokens | Qwen (licence custom, voir la carte du modele) | 2026-08-26 | 411 232 | 7 389 |
 | 7 | **Inkling 2 Mini** | [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 26,4 B | 5,4 B (3,1 B uniques) | 1 M tokens | Apache-2.0 | 2026-11-20 | 486 022 | 4 394 |
 | 8 | **Inkling 2 Small** | [`thinkingmachines/Inkling-2-Small`](https://huggingface.co/thinkingmachines/Inkling-2-Small) | 594 B | — | 1 M tokens | Apache-2.0 | 2026-11-12 | 240 551 | 743 |
 
@@ -66,7 +68,7 @@ Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles 
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image, video
 - **Licence** : MIT
-- **Telechargements (30 j)** : 4 478 682 — **Likes** : 3 313
+- **Telechargements (30 j)** : 4 478 682 — **Likes** : 3 314
 - **Parametres (safetensors)** : 321 323 031 390
 - **Notes** : Premier modele nativement multimodal de la serie GLM-5. Attention hybride sparse + lineaire (3,0x moins de calcul d'attention, 4,4x moins de KV cache que GLM-5.3), Manifold-Constrained Hyper-Connections. Teste anonymement sous le nom ox-alpha.
 - **Quants / formats derives** :
@@ -82,7 +84,7 @@ Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles 
 - **Contexte** : 1 M tokens (sortie recommandee : au moins 256 K tokens)
 - **Modalites** : texte, image
 - **Licence** : MIT
-- **Telechargements (30 j)** : 0 — **Likes** : 1 264
+- **Telechargements (30 j)** : 0 — **Likes** : 1 318
 - **Parametres (safetensors)** : 763 205 315 794
 - **Notes** : Dernier cru du Flash V4.1 (12/12/2026, annonce le 14/12 a 12:28 UTC). Premier modele de l'architecture Causal Encoder-Decoder (CED) de DeepSeek : MoE 384 experts top-6 + 1 partage, Hyper-Connections 4 canaux, attention sparse CSA2, memoire n-gram Engram, tete speculative DSpark, KV cache compresse a ~1/4 de la generation Flash precedente. 1214 introduit l'appel d'outils en parallele, ce qui coupe le nombre d'aller-retours et le temps de tache de bout en bout a longueur de sortie quasi identique. Gains annonces sur 1017 : Terminal-Bench 4.1 39,2 -> 61,1 ; Terminal-Bench Science 0.1 11,3 -> 46,5 ; SWE-sweep 4,9 -> 13,1 ; OSWorld V2.1 74,9 -> 83,3 ; THU-ResearchMath 42,7 -> 65,7. L'ID d'API et les tarifs restent inchanges.
 - **Version precedente** : [`deepseek-ai/DeepSeek-V4.1-Flash-1017`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
@@ -103,7 +105,7 @@ Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles 
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image, video
 - **Licence** : Apache-2.0
-- **Telechargements (30 j)** : 313 071 — **Likes** : 9 464
+- **Telechargements (30 j)** : 313 071 — **Likes** : 9 468
 - **Parametres (safetensors)** : 56 823 261 843
 - **Notes** : MoE multimodal 256 experts routes, architecture hybride Gated DeltaNet + Qwen Sparse Attention (QSA) + n-gram embeddings. Tourne sur un seul GPU quantifie ; comparable a Qwen3.8-Flash-Next pour ~1/3 de la taille.
 - **Quants / formats derives** :
@@ -118,7 +120,7 @@ Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles 
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image
 - **Licence** : Qwen (licence custom, voir la carte du modele)
-- **Telechargements (30 j)** : 411 232 — **Likes** : 7 388
+- **Telechargements (30 j)** : 411 232 — **Likes** : 7 389
 - **Parametres (safetensors)** : 179 999 981 459
 - **Notes** : Apercu architectural de la generation suivante, repris en production par Qwen4. Cout d'entrainement ~1/9 de Qwen3.7-Plus pour de meilleures capacites coding/bureau.
 - **Quants / formats derives** :

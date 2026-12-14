@@ -473,7 +473,7 @@
         "ok": true,
         "id": "zai-org/GLM-5.3-Flash",
         "dl": 4478682,
-        "likes": 3313,
+        "likes": 3314,
         "created": "2026-08-25",
         "lic": "mit",
         "params": 321323031390,
@@ -500,7 +500,7 @@
         {
           "id": "unsloth/GLM-5.3-Flash-GGUF",
           "dl": 896170,
-          "likes": 553,
+          "likes": 554,
           "created": "2026-08-26",
           "lic": "mit"
         },
@@ -646,7 +646,7 @@
           "kind": "GGUF (Maya)",
           "note": "Abliteration + recette Maya.",
           "dl": 28485,
-          "likes": 19,
+          "likes": 20,
           "created": "2026-10-10",
           "lic": "mit",
           "params": null,
@@ -686,7 +686,7 @@
         "ok": true,
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "dl": 0,
-        "likes": 1264,
+        "likes": 1318,
         "created": "2026-12-12",
         "lic": "mit",
         "params": 763205315794,
@@ -710,7 +710,7 @@
         {
           "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
           "dl": 0,
-          "likes": 35,
+          "likes": 38,
           "created": "2026-12-14",
           "lic": "mit"
         },
@@ -752,7 +752,7 @@
         {
           "id": "peasantsmith/DeepSeek-V4.1-Flash-1214-Maya-GGUF",
           "dl": 0,
-          "likes": 2,
+          "likes": 3,
           "created": "2026-12-14",
           "lic": "mit"
         }
@@ -763,7 +763,7 @@
           "kind": "poids complets",
           "note": "Seule abliteration publiee avec les poids reels (763 B, MIT), sortie le jour du modele.",
           "dl": 0,
-          "likes": 41,
+          "likes": 48,
           "created": "2026-12-14",
           "lic": "mit",
           "params": 763205315794,
@@ -806,7 +806,7 @@
         "ok": true,
         "id": "Qwen/Qwen4-35B-A3B",
         "dl": 313071,
-        "likes": 9464,
+        "likes": 9468,
         "created": "2026-12-03",
         "lic": "apache-2.0",
         "params": 56823261843,
@@ -833,7 +833,7 @@
         {
           "id": "unsloth/Qwen4-35B-A3B-GGUF",
           "dl": 30442817,
-          "likes": 3811,
+          "likes": 3813,
           "created": "2026-12-03",
           "lic": "apache-2.0"
         }
@@ -844,7 +844,7 @@
           "kind": "GGUF",
           "note": "Le plus telecharge des modles uncensored de la famille.",
           "dl": 11152849,
-          "likes": 3539,
+          "likes": 3541,
           "created": "2026-12-04",
           "lic": "apache-2.0",
           "params": null,
@@ -930,7 +930,7 @@
           "kind": "GGUF (Strata)",
           "note": "Variante Strata de l'abliteration SC117.",
           "dl": 787547,
-          "likes": 671,
+          "likes": 672,
           "created": "2026-12-04",
           "lic": "apache-2.0",
           "params": null,
@@ -997,7 +997,7 @@
           "kind": "GGUF",
           "note": "Abliteration Huihui.",
           "dl": 1366082,
-          "likes": 370,
+          "likes": 371,
           "created": "2026-12-09",
           "lic": "apache-2.0",
           "params": null,
@@ -1210,7 +1210,7 @@
         "ok": true,
         "id": "Qwen/Qwen3.8-Flash-Next",
         "dl": 411232,
-        "likes": 7388,
+        "likes": 7389,
         "created": "2026-08-24",
         "lic": "other",
         "params": 179999981459,
