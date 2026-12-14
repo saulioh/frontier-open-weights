@@ -11,6 +11,9 @@ Inkling 2 Mini et Inkling 2 Small.
 *Verification des metadonnees via l'API Hugging Face : 2026-12-14. Les compteurs de telechargement
 evoluent en permanence ; relancez `python3 scripts/check_updates.py` pour les rafraichir.*
 
+Depot jumeau : les variantes **abliterated / uncensored** de ces memes familles sont indexees dans
+[`frontier-open-weights-abliterated`](https://github.com/saulioh/frontier-open-weights-abliterated).
+
 ## Vue d'ensemble
 
 | # | Famille | Depot Hugging Face | Params total | Actifs | Contexte | Licence | Sortie | DL 30 j | Likes |
