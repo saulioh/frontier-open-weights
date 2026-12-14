@@ -6,20 +6,26 @@ Usage:
   python3 scripts/check_updates.py --check  # verifie seulement que les depots existent encore
 
 Aucune dependance externe : uniquement la bibliotheque standard.
+
+Un HTTP 429 (limite de debit de l'API) n'est PAS un lien mort : le depot est reporte dans une
+section distincte et n'affecte pas le code de sortie. Le script patiente 0,12 s entre deux
+requetes ; espacez les executions si l'API limite malgre tout.
 """
 import argparse
 import json
 import os
 import sys
+import time
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "models.json")
 API = "https://huggingface.co/api/models/"
+DELAY = 0.12
 
 
 def fetch(model_id):
-    req = urllib.request.Request(API + model_id, headers={"User-Agent": "frontier-open-weights-index"})
+    req = urllib.request.Request(API + model_id, headers={"User-Agent": "open-weights-index"})
     with urllib.request.urlopen(req, timeout=30) as r:
         d = json.load(r)
     return {
@@ -39,12 +45,11 @@ def main():
     with open(DATA, encoding="utf-8") as fh:
         data = json.load(fh)
 
-    dead, changed, checked = [], [], 0
+    dead, changed, limited, checked = [], [], [], 0
     for fam in data["families"]:
         entries = []
-        for slot in ("official",):
-            if fam.get(slot):
-                entries.append((f"{fam['name']} / {slot}", fam[slot], fam["repo"]))
+        if fam.get("official"):
+            entries.append((f"{fam['name']} / official", fam["official"], fam["repo"]))
         for q in fam.get("quants", []):
             entries.append((f"{fam['name']} / quant", q, q["id"]))
         for v in fam.get("variants", []):
@@ -52,10 +57,15 @@ def main():
 
         for label, obj, model_id in entries:
             checked += 1
+            time.sleep(DELAY)
             try:
                 fresh = fetch(model_id)
-            except Exception as exc:  # 404, 401 (gated), reseau
-                dead.append((label, model_id, str(exc)[:70]))
+            except Exception as exc:  # 404, 401 (acces restreint), 429 (limite de debit), reseau
+                msg = str(exc)
+                if "429" in msg or "Too Many Requests" in msg:
+                    limited.append((label, model_id))
+                else:
+                    dead.append((label, model_id, msg[:70]))
                 continue
             for key in ("dl", "likes", "created", "lic"):
                 if fresh.get(key) is not None and obj.get(key) != fresh[key]:
@@ -70,11 +80,15 @@ def main():
         print("\nCompteurs mis a jour :")
         for label, model_id, key, before, after in sorted(changed, key=lambda x: -(x[4] or 0))[:25]:
             print(f"  {model_id:70} {key}: {before} -> {after}")
+    if limited:
+        print(f"\n{len(limited)} depots non verifies (limite de debit de l'API, HTTP 429) — relancez plus tard :")
+        for label, model_id in limited[:10]:
+            print(f"  [{label}] {model_id}")
     if dead:
-        print("\nDepots indisponibles (supprimes, renommes ou soumis a autorisation) :")
+        print("\nDepots indisponibles (supprimes, renommes ou acces restreint) :")
         for label, model_id, err in dead:
             print(f"  [{label}] {model_id} : {err}")
-    else:
+    elif not limited:
         print("Aucun lien mort.")
 
     if not args.check:
