@@ -21,13 +21,13 @@ les modeles de generation d'images, de videos et d'audio dans
 | # | Famille | Depot Hugging Face | Params total | Actifs | Contexte | Licence | Sortie | DL 30 j | Likes |
 |---|---------|--------------------|--------------|--------|----------|---------|--------|---------|-------|
 | 1 | **Ergo** | [`Amazon-FMR/Ergo`](https://huggingface.co/Amazon-FMR/Ergo) | 1,1 T | 55 B | 1 M tokens | Amazon Ergo Open-Weights License (custom) | 2026-12-01 | 54 345 | 3 143 |
-| 2 | **GLM-5.3** | [`zai-org/GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3) | 753 B | — | 1 M tokens | GLM-5.3 (licence custom Z.ai) | 2026-08-27 | 586 260 | 2 602 |
-| 3 | **GLM-5.3-Flash** | [`zai-org/GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash) | 320 B | 18 B | 1 M tokens | MIT | 2026-08-26 | 4 478 682 | 3 314 |
-| 4 | **DeepSeek V4.1 Flash** | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 552 B (763 B avec Engram/MTP) | 8 B en entree / 16 B en sortie | 1 M tokens (sortie recommandee : au moins 256 K tokens) | MIT | 2026-12-14 | 0 | 1 318 |
-| 5 | **Qwen4-35B** | [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35 B + 20,5 B PLE (56,8 B) | ~3,8 B | 1 M tokens | Apache-2.0 | 2026-12-04 | 313 071 | 9 468 |
+| 2 | **GLM-5.3** | [`zai-org/GLM-5.3`](https://huggingface.co/zai-org/GLM-5.3) | 753 B | — | 1 M tokens | GLM-5.3 (licence custom Z.ai) | 2026-08-27 | 586 260 | 2 606 |
+| 3 | **GLM-5.3-Flash** | [`zai-org/GLM-5.3-Flash`](https://huggingface.co/zai-org/GLM-5.3-Flash) | 320 B | 18 B | 1 M tokens | MIT | 2026-08-26 | 4 478 682 | 3 315 |
+| 4 | **DeepSeek V4.1 Flash** | [`deepseek-ai/DeepSeek-V4.1-Flash-1214`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 552 B (763 B avec Engram/MTP) | 8 B en entree / 16 B en sortie | 1 M tokens (sortie recommandee : au moins 256 K tokens) | MIT | 2026-12-14 | 0 | 1 604 |
+| 5 | **Qwen4-35B** | [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35 B + 20,5 B PLE (56,8 B) | ~3,8 B | 1 M tokens | Apache-2.0 | 2026-12-04 | 313 071 | 9 512 |
 | 6 | **Qwen3.8-Flash-Next** | [`Qwen/Qwen3.8-Flash-Next`](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) | 125 B + 51 B n-gram (180 B) | 6 B | 1 M tokens | Qwen (licence custom, voir la carte du modele) | 2026-08-26 | 411 232 | 7 389 |
-| 7 | **Inkling 2 Mini** | [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 26,4 B | 5,4 B (3,1 B uniques) | 1 M tokens | Apache-2.0 | 2026-11-20 | 486 022 | 4 394 |
-| 8 | **Inkling 2 Small** | [`thinkingmachines/Inkling-2-Small`](https://huggingface.co/thinkingmachines/Inkling-2-Small) | 594 B | — | 1 M tokens | Apache-2.0 | 2026-11-12 | 240 551 | 743 |
+| 7 | **Inkling 2 Mini** | [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 26,4 B | 5,4 B (3,1 B uniques) | 1 M tokens | Apache-2.0 | 2026-11-20 | 486 022 | 4 399 |
+| 8 | **Inkling 2 Small** | [`thinkingmachines/Inkling-2-Small`](https://huggingface.co/thinkingmachines/Inkling-2-Small) | 594 B | — | 1 M tokens | Apache-2.0 | 2026-11-12 | 240 551 | 744 |
 
 ## Detail par modele
 
@@ -54,7 +54,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens
 - **Modalites** : texte
 - **Licence** : GLM-5.3 (licence custom Z.ai)
-- **Telechargements (30 j)** : 586 260 — **Likes** : 2 602
+- **Telechargements (30 j)** : 586 260 — **Likes** : 2 606
 - **Parametres (safetensors)** : 753 329 940 480
 - **Notes** : MoE 753 B, meme base que GLM-5.2 (les gains viennent du post-training). SOTA open-weights en coding ; capacites cyber emergentes. Poids BF16 et FP8.
 - **Quants / formats derives** :
@@ -68,7 +68,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image, video
 - **Licence** : MIT
-- **Telechargements (30 j)** : 4 478 682 — **Likes** : 3 314
+- **Telechargements (30 j)** : 4 478 682 — **Likes** : 3 315
 - **Parametres (safetensors)** : 321 323 031 390
 - **Notes** : Premier modele nativement multimodal de la serie GLM-5. Attention hybride sparse + lineaire (3,0x moins de calcul d'attention, 4,4x moins de KV cache que GLM-5.3), Manifold-Constrained Hyper-Connections. Teste anonymement sous le nom ox-alpha.
 - **Quants / formats derives** :
@@ -84,7 +84,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens (sortie recommandee : au moins 256 K tokens)
 - **Modalites** : texte, image
 - **Licence** : MIT
-- **Telechargements (30 j)** : 0 — **Likes** : 1 318
+- **Telechargements (30 j)** : 0 — **Likes** : 1 604
 - **Parametres (safetensors)** : 763 205 315 794
 - **Notes** : Dernier cru du Flash V4.1 (12/12/2026, annonce le 14/12 a 12:28 UTC). Premier modele de l'architecture Causal Encoder-Decoder (CED) de DeepSeek : MoE 384 experts top-6 + 1 partage, Hyper-Connections 4 canaux, attention sparse CSA2, memoire n-gram Engram, tete speculative DSpark, KV cache compresse a ~1/4 de la generation Flash precedente. 1214 introduit l'appel d'outils en parallele, ce qui coupe le nombre d'aller-retours et le temps de tache de bout en bout a longueur de sortie quasi identique. Gains annonces sur 1017 : Terminal-Bench 4.1 39,2 -> 61,1 ; Terminal-Bench Science 0.1 11,3 -> 46,5 ; SWE-sweep 4,9 -> 13,1 ; OSWorld V2.1 74,9 -> 83,3 ; THU-ResearchMath 42,7 -> 65,7. L'ID d'API et les tarifs restent inchanges.
 - **Version precedente** : [`deepseek-ai/DeepSeek-V4.1-Flash-1017`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
@@ -105,7 +105,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image, video
 - **Licence** : Apache-2.0
-- **Telechargements (30 j)** : 313 071 — **Likes** : 9 468
+- **Telechargements (30 j)** : 313 071 — **Likes** : 9 512
 - **Parametres (safetensors)** : 56 823 261 843
 - **Notes** : MoE multimodal 256 experts routes, architecture hybride Gated DeltaNet + Qwen Sparse Attention (QSA) + n-gram embeddings. Tourne sur un seul GPU quantifie ; comparable a Qwen3.8-Flash-Next pour ~1/3 de la taille.
 - **Quants / formats derives** :
@@ -134,7 +134,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image
 - **Licence** : Apache-2.0
-- **Telechargements (30 j)** : 486 022 — **Likes** : 4 394
+- **Telechargements (30 j)** : 486 022 — **Likes** : 4 399
 - **Parametres (safetensors)** : 26 388 646 440
 - **Notes** : Transformer 'looped' : les 12 couches centrales sont rejouees 3x (48 passes de couche pour 24 couches de poids), 8 experts sur 128 par couche. Tourne sur un seul GPU consumer / MacBook. Quants NVFP4 et MXFP8 natifs + draft DSpark.
 - **Quants / formats derives** :
@@ -150,7 +150,7 @@ les modeles de generation d'images, de videos et d'audio dans
 - **Contexte** : 1 M tokens
 - **Modalites** : texte, image
 - **Licence** : Apache-2.0
-- **Telechargements (30 j)** : 240 551 — **Likes** : 743
+- **Telechargements (30 j)** : 240 551 — **Likes** : 744
 - **Parametres (safetensors)** : 594 050 672 720
 - **Notes** : Gros MoE agentique (384 experts par couche, 48 passes de couche par token), Block Attention Residuals + attention hybride locale/globale. Cible : coding agentique, raisonnement visuel, travail documentaire.
 - **Quants / formats derives** :
