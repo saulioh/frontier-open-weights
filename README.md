@@ -1,19 +1,17 @@
 # Modeles frontiere open-weights — dernieres sorties
 
 Index verifie des dernieres sorties **open-weights** (poids reellement telechargeables) des modeles
-cites : Ergo, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen4-35B, Qwen3.8-Flash-Next,
-Inkling 2 Mini et Inkling 2 Small.
+cites : Ergo, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash, Qwen4-35B, Qwen3.8-Flash-Next, Inkling 2 Mini, Inkling 2 Small.
 
 > **Ce depot ne contient aucun poids.** GitHub ne peut pas heberger ces modeles : de 26 B a 1,1 T de
 > parametres, soit de quelques dizaines de Go a environ 2 To en BF16. Ce depot fournit l'index, les
 > metadonnees et les liens de telechargement directs vers Hugging Face.
 
-*Verification des metadonnees via l'API Hugging Face : 2026-12-14. Les compteurs de telechargement
+*Verification des metadonnees via l'API Hugging Face : 2026-12-15. Les compteurs de telechargement
 evoluent en permanence ; relancez `python3 scripts/check_updates.py` pour les rafraichir.*
 
 Depots freres : les variantes **abliterated / uncensored** de ces memes familles sont indexees dans
-[`frontier-open-weights-abliterated`](https://github.com/saulioh/frontier-open-weights-abliterated), et
-les modeles de generation d'images, de videos et d'audio dans
+[`frontier-open-weights-abliterated`](https://github.com/saulioh/frontier-open-weights-abliterated), et les modeles de generation d'images, de videos et d'audio dans
 [`open-media-models`](https://github.com/saulioh/open-media-models).
 
 ## Vue d'ensemble
@@ -167,6 +165,10 @@ hf download Qwen/Qwen4-35B-A3B --local-dir ./models/Qwen4-35B-A3B
 
 # un quant GGUF specifique
 hf download ggml-org/Qwen4-35B-A3B-GGUF --include "Q4_K_M/*" --local-dir ./models/qwen4-gguf
+
+# via le script du depot (resolution automatique du nom)
+./scripts/download.sh qwen4
+./scripts/download.sh qwen4 unsloth/Qwen4-35B-A3B-GGUF
 ```
 
 Les modeles sont aussi disponibles sur ModelScope pour Qwen (`modelscope.cn/organization/qwen`) et
@@ -177,6 +179,7 @@ sur les Inference Providers de Hugging Face pour la plupart des familles.
 ```bash
 python3 scripts/check_updates.py          # rafraichit data/models.json depuis l'API HF
 python3 scripts/check_updates.py --check  # signale uniquement les depots devenus indisponibles
+python3 scripts/build_readme.py           # reconstruit ce README depuis models.json
 ```
 
 ## Licence de ce depot

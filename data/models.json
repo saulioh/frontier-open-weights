@@ -760,61 +760,133 @@
       "variants": [
         {
           "repo": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-          "kind": "poids complets",
-          "note": "Abliteration sur les poids reels (763 B, MIT), sortie le jour du modele.",
-          "dl": 0,
-          "likes": 109,
+          "kind": "poids complets (763 B)",
+          "note": "Abliteration sur les poids reels, sortie le jour du modele. La plus aimee du champ.",
+          "dl": 1966,
+          "likes": 366,
           "created": "2026-12-14",
           "lic": "mit",
-          "params": 763205315794,
-          "tags": [
-            "transformers",
-            "safetensors",
-            "deepseek_v41",
-            "text-generation",
-            "uncensored",
-            "abliterated",
-            "deepseek",
-            "image-text-to-text",
-            "conversational",
-            "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-            "base_model:finetune:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-            "license:mit",
-            "endpoints_compatible",
-            "8-bit",
-            "fp8",
-            "region:us"
-          ]
+          "params": 763205315794
         },
         {
           "repo": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
           "kind": "GGUF (GSQ-RCO)",
-          "note": "Quants uncensored signes AtomicChat : IQ1_M, IQ2_XXS et Q2_K-Fast, avec le brouillon speculatif DSpark et le mmproj vision. La voie pour les machines a memoire limitee.",
-          "dl": 0,
-          "likes": 33,
+          "note": "Quants uncensored signes AtomicChat : IQ1_M, IQ2_XXS et Q2_K-Fast, avec le brouillon speculatif DSpark et le mmproj vision.",
+          "dl": 20800,
+          "likes": 304,
           "created": "2026-12-14",
           "lic": "mit",
-          "params": null,
-          "tags": [
-            "gguf",
-            "atomic-chat",
-            "deepseek",
-            "deepseek_v41",
-            "moe",
-            "gsq",
-            "rco",
-            "mixed-precision",
-            "uncensored",
-            "llama-cpp",
-            "text-generation",
-            "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-            "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-            "license:mit",
-            "endpoints_compatible",
-            "region:us",
-            "imatrix",
-            "conversational"
-          ]
+          "params": null
+        },
+        {
+          "repo": "0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+          "kind": "poids complets (FP8/MXFP4 natifs)",
+          "note": "Obliteration de la direction de refus selon la methodologie OBLITERATUS (Elder Plinius) : chirurgie du flux residuel sur tout le reseau, projection native FP8/MXFP4, 3 passes de re-sondage iteratif, lexotomie de sortie de CoT. 510 Go en 48 shards, edites dans le format natif du modele sans dequantification : compatibilite vLLM TP=4, noyaux MoE b12x, streaming Engram et decodage speculatif DSpark preservee.",
+          "dl": 13,
+          "likes": 45,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": 763205315794
+        },
+        {
+          "repo": "xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-uncensored",
+          "kind": "poids complets",
+          "note": "Abliteration complete en 48 shards (510 Go), sous MIT. La deuxieme plus aimee.",
+          "dl": 61,
+          "likes": 197,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": 763205315794
+        },
+        {
+          "repo": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED",
+          "kind": "poids complets",
+          "note": "Uncensor poids-niveau de dealignai (510 Go). Licence 'other' : lisez la carte du modele.",
+          "dl": 81,
+          "likes": 51,
+          "created": "2026-12-14",
+          "lic": "other",
+          "params": 763205315794
+        },
+        {
+          "repo": "heabsy/DeepSeek-V4.1-Flash-1214-Uncensored-GGUF",
+          "kind": "GGUF, 8 jeux de quants",
+          "note": "Le plus large choix de quantifications uncensored : HC-IQ2_M, HC-IQ2_XXS, HC-MXFP4, HC-Q2_K, HC-Q3_K_M, IQ2_M, IQ2_XXS et MXFP4-T4 (3,7 To au total, a choisir).",
+          "dl": 8,
+          "likes": 32,
+          "created": "2026-12-15",
+          "lic": "other",
+          "params": null
+        },
+        {
+          "repo": "orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-GGUF",
+          "kind": "GGUF (Mix-128G / Mix-256G)",
+          "note": "Quants abliterated en mixes de 128 et 256 Go, pour tenir sur un poste unique.",
+          "dl": 188,
+          "likes": 19,
+          "created": "2026-12-14",
+          "lic": "mit",
+          "params": null
+        },
+        {
+          "repo": "mrfakename/DeepSeek-V4.1-Flash-1214-abliterated",
+          "kind": "poids complets + LoRA",
+          "note": "Fournit aussi l'abliteration-lora.gguf et un jeu Q8_0 separe.",
+          "dl": 145,
+          "likes": 11,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": 763205315794
+        },
+        {
+          "repo": "orcarouter/DeepSeek-V4.1-Flash-1214-abliterated-MLX",
+          "kind": "MLX 2, 3 et 4 bits",
+          "note": "Pour Mac Apple Silicon, trois niveaux de quantification.",
+          "dl": 0,
+          "likes": 7,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": null
+        },
+        {
+          "repo": "Piecrust/DeepSeek-V4.1-Flash-1214-Abliterated",
+          "kind": "poids complets",
+          "note": "Abliteration complete en 48 shards, sous MIT.",
+          "dl": 147,
+          "likes": 6,
+          "created": "2026-12-14",
+          "lic": "mit",
+          "params": 763205315794
+        },
+        {
+          "repo": "yetalabs/DeepSeek-V4.1-Flash-1214-Abliterated-v2",
+          "kind": "poids complets + base Heretic",
+          "note": "Abliteration v2 ; la base d'edition Heretic est fournie separement.",
+          "dl": 73,
+          "likes": 3,
+          "created": "2026-12-14",
+          "lic": "mit",
+          "params": 763205315794
+        },
+        {
+          "repo": "Kujirachan/DeepSeek-V4.1-Flash-1214-CHiPS-Abliterated-GGUF",
+          "kind": "GGUF (CHiPS, UD-IQ1_M)",
+          "note": "Recette CHiPS appliquee a un quant Unsloth Dynamic.",
+          "dl": 0,
+          "likes": 0,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": null
+        },
+        {
+          "repo": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-DwarfStar-GGUF",
+          "kind": "GGUF, fichier unique",
+          "note": "Un seul fichier GGUF de 366 Go, sans decoupage en shards.",
+          "dl": 0,
+          "likes": 0,
+          "created": "2026-12-15",
+          "lic": "mit",
+          "params": null
         }
       ]
     },
